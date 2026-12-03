@@ -40,7 +40,7 @@ module.exports = {
       fontFamily: {
         // sans is the default font applied by tailwind, so alias
         // it to our custom font
-        sans: "Crimson Pro",
+        sans: "Hind",
         // reset serif and mono fonts
         serif: "serif",
         mono: "mono",
