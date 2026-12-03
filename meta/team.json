@@ -23,24 +23,6 @@
       "status": "current"
     },
     {
-      "name": "Adam Cox",
-      "title": "Software Engineer & Co-Investigator ",
-      "image": "/images/headshot-ac.png",
-      "desc_short": "Adam is a geospatial developer with a background in GIS and archaeology, and a passion for open source software. Originally from southwestern Wisconsin, he lives in New Orleans, Louisiana ...",
-      "links": [
-        {
-          "link_label": "LinkedIn",
-          "link_url": "https://www.linkedin.com/in/mradamcox/"
-        },
-        {
-          "link_label": "GitHub",
-          "link_url": "https://github.com/mradamcox"
-        }
-      ],
-      "desc_long": "Adam is a geospatial developer with a background in GIS and archaeology, and a passion for open source software. Originally from southwestern Wisconsin, he lives in New Orleans, Louisiana. Adam leads engineering and infrastructure development at HeRoP, contributes to open-source development of multiple projects including GeoBlacklight, and investigates innovative ways to preserve, integrate, and extend historical data for community engagement.",
-      "status": "current"
-    },
-    {
       "name": "Pengyin Shan",
       "title": "Software Engineer & Co-Investigator ",
       "image": "/images/headshot-ps.png",
@@ -56,15 +38,6 @@
         }
       ],
       "desc_long": "Pengyin is a passionate programmer with multiple years of full-stack expertise, serving large higher-education institutions. Her main focus is to develop accessible web applications to virtualize and utilize unstructured, complex, and multilingual datasets. She has a B.S. in Computer Science Engineering and an M.B.A. degree.",
-      "status": "current"
-    },
-    {
-      "name": "José Alavez",
-      "title": "Postdoctoral Scholar",
-      "image": "/images/headshot-ja.png",
-      "desc_short": "José holds a PhD in Geography from Concordia University (Montreal). His research integrates diverse contemporary mapping theories and practices to gain insights into human experiences and narratives ...",
-      "links": [],
-      "desc_long": "José holds a PhD in Geography from Concordia University (Montreal). His research integrates diverse contemporary mapping theories and practices to gain insights into human experiences and narratives. During his doctoral dissertation, he charted the global and intimate posthumous geographies of migrants who faced the loss of a loved one in Quebec, Canada. In his earlier academic pursuits, he examined the domestic spaces inhabited by the homeless community in Mexico City, and he also developed methodological frameworks to bridge the realms of digital humanities and cartography.",
       "status": "current"
     },
     {
@@ -144,6 +117,15 @@
       "desc_short": "Camrin has a BA and MA in urban planning from the University of Illinois at Urbana-Champaign..."
     },
     {
+      "name": "Kamaria Barronville",
+      "title": "Instructional Designer",
+      "image": "/images/headshot-kb.png",
+      "desc_short": "Kamaria is pursuing her doctoral degree in Urban Educational Leadership at Morgan State University. Drawing on her interdisciplinary expertise, Kamaria focuses on bridging the gap ...",
+      "links": [],
+      "desc_long": "Kamaria is pursuing her doctoral degree in Urban Educational Leadership at Morgan State University. Drawing on her interdisciplinary expertise, Kamaria focuses on bridging the gap between urban education and policy by exploring innovative approaches to promote equitable and inclusive educational practices. At HeRoP, Kamaria leverages her knowledge and skills to contribute to the development and implementation of effective instructional strategies within the lab’s research initiatives.",
+      "status": "current"
+    },
+    {
       "name": "Andre Vines",
       "title": "Graphic Designer",
       "image": "/images/headshot-av.png",
@@ -167,12 +149,30 @@
       "image": "/images/headshot-cz.png"
     },
     {
-      "name": "Kamaria Barronville",
-      "title": "Instructional Designer",
-      "image": "/images/headshot-kb.png",
-      "desc_short": "Kamaria is pursuing her doctoral degree in Urban Educational Leadership at Morgan State University. Drawing on her interdisciplinary expertise, Kamaria focuses on bridging the gap ...",
+      "name": "José Alavez",
+      "title": "Postdoctoral Scholar",
+      "image": "/images/headshot-ja.png",
+      "desc_short": "José holds a PhD in Geography from Concordia University (Montreal). His research integrates diverse contemporary mapping theories and practices to gain insights into human experiences and narratives ...",
       "links": [],
-      "desc_long": "Kamaria is pursuing her doctoral degree in Urban Educational Leadership at Morgan State University. Drawing on her interdisciplinary expertise, Kamaria focuses on bridging the gap between urban education and policy by exploring innovative approaches to promote equitable and inclusive educational practices. At HeRoP, Kamaria leverages her knowledge and skills to contribute to the development and implementation of effective instructional strategies within the lab’s research initiatives.",
+      "desc_long": "José holds a PhD in Geography from Concordia University (Montreal). His research integrates diverse contemporary mapping theories and practices to gain insights into human experiences and narratives. During his doctoral dissertation, he charted the global and intimate posthumous geographies of migrants who faced the loss of a loved one in Quebec, Canada. In his earlier academic pursuits, he examined the domestic spaces inhabited by the homeless community in Mexico City, and he also developed methodological frameworks to bridge the realms of digital humanities and cartography.",
+      "status": "past"
+    },
+    {
+      "name": "Adam Cox",
+      "title": "Software Engineer & Co-Investigator ",
+      "image": "/images/headshot-ac.png",
+      "desc_short": "Adam is a geospatial developer with a background in GIS and archaeology, and a passion for open source software. Originally from southwestern Wisconsin, he lives in New Orleans, Louisiana ...",
+      "links": [
+        {
+          "link_label": "LinkedIn",
+          "link_url": "https://www.linkedin.com/in/mradamcox/"
+        },
+        {
+          "link_label": "GitHub",
+          "link_url": "https://github.com/mradamcox"
+        }
+      ],
+      "desc_long": "Adam is a geospatial developer with a background in GIS and archaeology, and a passion for open source software. Originally from southwestern Wisconsin, he lives in New Orleans, Louisiana. Adam leads engineering and infrastructure development at HeRoP, contributes to open-source development of multiple projects including GeoBlacklight, and investigates innovative ways to preserve, integrate, and extend historical data for community engagement.",
       "status": "past"
     },
     {
