@@ -141,6 +141,42 @@ collections:
                 widget: boolean
                 required: false
 
+  - name: "pages"
+    label: "Pages"
+    delete: false
+    editor:
+      preview: false
+    files:
+      - name: "data_discovery_about"
+        label: "Data Discovery About"
+        file: "meta/data_discovery_about.json"
+        description: "Content of the Data Discovery About page at /data-discovery/about"
+        fields:
+          - name: title
+            label: Title
+            widget: string
+          - name: intro
+            label: Introduction
+            widget: markdown
+            buttons: [bold, italic, link, bulleted-list, numbered-list]
+            editor_components: []
+            hint: "Leave a blank line between paragraphs"
+          - name: criteria
+            label: Criteria
+            label_singular: "Criterion"
+            widget: list
+            summary: "{{fields.title}}"
+            hint: "Shown as expandable cards; the first one starts open"
+            fields:
+              - name: title
+                label: Title
+                widget: string
+              - name: body
+                label: Body
+                widget: markdown
+                buttons: [bold, italic, link, bulleted-list, numbered-list]
+                editor_components: []
+
   - name: "people"
     label: "People"
     delete: false

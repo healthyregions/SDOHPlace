@@ -121,6 +121,7 @@ const NavBar = (): JSX.Element => {
 
   const resourcesItems = [
     { title: "Data Discovery", url: "https://search.sdohplace.org" },
+    { title: "About", url: "/data-discovery/about", subitem: true },
     { title: "Data Refuge", url: "/data-refuge" },
     { title: "Community Toolkit", url: "https://toolkit.sdohplace.org" },
     { title: "SDOH Guides", url: "/guides" },
@@ -163,7 +164,8 @@ const NavBar = (): JSX.Element => {
           {/* Resources Menu */}
           <li
             className={`mt-4 ml-6 ${
-              router.pathname == "/search"
+              router.pathname == "/search" ||
+              router.pathname.startsWith("/data-discovery")
                 ? "active"
                 : ""
             }`}
@@ -261,7 +263,7 @@ const NavBar = (): JSX.Element => {
           <ul className="navbar-mobile">
             <li>
               <Link href="/">
-                <Image width={150} height={75} src={'./logos/sdoh-logo-navbar-mobile.svg'} alt={'LOGO'} />
+                <Image width={150} height={75} src={'/logos/sdoh-logo-navbar-mobile.svg'} alt={'LOGO'} />
               </Link>
             </li>
 
