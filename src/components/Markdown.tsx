@@ -28,7 +28,7 @@ export default function Markdown({
 }: MarkdownProps): JSX.Element {
   return (
     <div
-      className={`[&_ol]:list-decimal [&_ol]:pl-6 [&_ul]:list-disc [&_ul]:pl-6 ${className}`}
+      className={`marker:text-salmonpink [&_ol]:list-decimal [&_ol]:pl-8 [&_ul]:list-disc [&_ul]:pl-8 ${className}`}
     >
       <MDXRemote {...source} components={components} />
     </div>

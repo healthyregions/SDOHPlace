@@ -1,11 +1,8 @@
 import * as React from "react";
 import type { GetStaticProps, NextPage } from "next";
 import type { MDXRemoteSerializeResult } from "next-mdx-remote";
+import Layout from "@/components/Layout";
 import BasicPageMeta from "@/components/meta/BasicPageMeta";
-import NavBar from "@/components/NavBar";
-import TopLines from "@/components/TopLines";
-import Footer from "@/components/homepage/footer";
-import PageBanner from "@/components/PageBanner";
 import AccordionCard from "@/components/AccordionCard";
 import Markdown from "@/components/Markdown";
 import { serializeMarkdown } from "@/lib/markdown";
@@ -43,44 +40,29 @@ const DataDiscoveryAbout: NextPage<DataDiscoveryAboutProps> = ({
   criteria,
 }) => {
   return (
-    <>
+    <Layout page_header={title}>
       <BasicPageMeta
         title={title}
         description="Learn about the SDOH & Place Data Discovery App and how datasets are selected for indexing."
       />
-      <NavBar />
-      <TopLines />
-      <main className="pt-24 min-[940px]:pt-32">
-        <PageBanner
-          title={title}
-          iconSrc="/icons/data_discovery_icon.png"
-          iconAlt="Data Discovery logo"
-        />
-        <div className="px-5 pb-[8rem] pt-12">
-          <div className="mx-auto max-w-[1068px]">
-            <Markdown
-              source={intro}
-              className="flex flex-col gap-6 text-l leading-8 text-almostblack"
-            />
-            <div className="mt-12 flex flex-col gap-3">
-              {criteria.map((criterion, index) => (
-                <AccordionCard
-                  key={criterion.title}
-                  title={criterion.title}
-                  defaultOpen={index === 0}
-                >
-                  <Markdown
-                    source={criterion.body}
-                    className="flex flex-col gap-4"
-                  />
-                </AccordionCard>
-              ))}
-            </div>
-          </div>
+      <div className="w-full pb-[8rem] text-xl leading-[133.333%] text-stone-900">
+        <Markdown source={intro} className="flex flex-col gap-4" />
+        <div className="mt-12 flex flex-col gap-3">
+          {criteria.map((criterion, index) => (
+            <AccordionCard
+              key={criterion.title}
+              title={criterion.title}
+              defaultOpen={index === 0}
+            >
+              <Markdown
+                source={criterion.body}
+                className="flex flex-col gap-4"
+              />
+            </AccordionCard>
+          ))}
         </div>
-      </main>
-      <Footer />
-    </>
+      </div>
+    </Layout>
   );
 };
 
