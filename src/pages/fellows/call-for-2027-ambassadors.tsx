@@ -2,9 +2,9 @@ import CallPage, { List, ListItem, NumberedList, Paragraph, SubList } from "@/co
 import Link from "next/link";
 import React from "react";
 
-export default function CallForFellows() {
+export default function CallForAmbassadors() {
   return (
-    <CallPage title="Call for Fellow 2027">
+    <CallPage title="Call for 2027 Ambassadors">
       <Paragraph>
         The <strong>SDOH & PLACE Fellowship Program</strong> is a part-time virtual program where Ambassadors
         will learn how to develop a social determinants of health (SDOH) place-based visualization
