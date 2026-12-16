@@ -130,6 +130,7 @@ const NavBar = (): JSX.Element => {
 
   const communityItems = [
     { title: "Fellows", url: "/fellows" },
+    { title: "Call for Fellow 2027", url: "/fellows/call-for-fellows", subitem: true },
     { title: "Showcase", url: "/showcase", subitem: true },
     { title: "Partner Projects", url: "" },
     { title: "Butterflies Rising", url: "https://butterflies-rising.sdohplace.org/", subitem: true, target: "_blank" },
@@ -178,7 +179,7 @@ const NavBar = (): JSX.Element => {
           {/* Community Menu */}
           <li
             className={`mt-4 ml-6 ${
-              router.pathname == "/fellows" ||
+              router.pathname.startsWith("/fellows") ||
               router.pathname.startsWith("/showcase")
                 ? "active"
                 : ""
