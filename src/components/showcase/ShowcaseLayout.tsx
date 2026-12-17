@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import HeaderImage from "@/components/HeaderImage";
+import FullWidthImage from "@/components/FullWidthImage";
 import styles from "@/public/styles/posts.module.css";
 import Copyright from "../news/Copyright";
 import { getFellow } from "@/lib/people";
@@ -53,7 +53,7 @@ export default function ShowcaseLayout({
           <header>
             <h1 className={"showcase-header"}>{title}</h1>
           </header>
-          <HeaderImage src={image} alt="ad" />
+          <FullWidthImage src={image} alt="ad" />
           <div className={styles.metadata}>
             <p style={{ marginTop: "0.5rem" }}>Tech used: {techUsed}</p>
             <p>

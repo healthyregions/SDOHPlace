@@ -1,5 +1,6 @@
 import CallPage, { List, ListItem, NumberedList, PageSection, Paragraph, SubList } from "@/components/CallPage";
 import { SideMenuItem } from "@/components/SideMenu";
+import FullWidthImage from "@/components/FullWidthImage";
 import Link from "next/link";
 import React from "react";
 
@@ -21,7 +22,7 @@ const menu: SideMenuItem[] = [
 
 export default function AboutProgram() {
   return (
-    <CallPage title="About Program" image="/images/about-fellowship.png" menu={menu}>
+    <CallPage title="About Program" image={{ src: "/images/about-fellowship.png", alt: "", width: 2600, height: 1200 }} menu={menu}>
       <Paragraph>
         The <strong>SDOH & PLACE Fellowship Program</strong> is a part-time virtual program where Ambassadors
         will learn how to develop a social determinants of health (SDOH) place-based visualization
@@ -171,6 +172,8 @@ export default function AboutProgram() {
           </Paragraph>
         </PageSection>
       </PageSection>
+
+      <FullWidthImage src="/images/cfa-fellowship.png" alt="" width={1000} height={800} className="mt-14" />
 
       <PageSection item={howToApply}>
         <Paragraph>
