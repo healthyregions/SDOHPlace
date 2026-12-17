@@ -399,6 +399,52 @@ article table td {
   }
 }
 
+/* Page sections + side menu for About Fellowship Program page, reusable */
+
+.page-section {
+  @apply mt-14 scroll-mt-8;
+}
+
+.page-section .page-section {
+  @apply mt-7;
+}
+
+.side-menu-column {
+  @apply md:w-64 md:shrink-0;
+}
+
+.side-menu {
+  @apply font-sans text-base md:sticky md:top-8;
+}
+
+.side-menu-title {
+  @apply mb-3 text-sm font-bold uppercase tracking-[0.03125rem] text-darkgray max-md:hidden;
+}
+
+.side-menu-toggle {
+  @apply flex w-full items-center gap-2 rounded-lg bg-lightviolet px-4 py-3 font-bold text-frenchviolet md:hidden;
+}
+
+.side-menu-list {
+  @apply border-l-2 border-lightgray max-md:mt-3 max-md:hidden;
+}
+
+.side-menu-list.open {
+  @apply max-md:block;
+}
+
+.side-menu-link {
+  @apply -ml-0.5 block border-l-2 border-transparent py-1.5 pl-4 text-almostblack no-underline hover:text-frenchviolet;
+}
+
+.side-menu-link.active {
+  @apply border-salmonpink font-bold text-frenchviolet;
+}
+
+.side-menu-sublist .side-menu-link {
+  @apply pl-8 text-s;
+}
+
 /* for some reason, this class is not built into tailwind CSS... */
 .before\:border-1:before{content:var(--tw-content);border-width:1px}
 

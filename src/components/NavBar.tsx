@@ -130,7 +130,7 @@ const NavBar = (): JSX.Element => {
 
   const communityItems = [
     { title: "Fellows", url: "/fellows" },
-    { title: "Call for 2027 Ambassadors", url: "/fellows/call-for-2027-ambassadors", subitem: true },
+    { title: "About Program", url: "/fellows/about-program", subitem: true },
     { title: "Showcase", url: "/showcase", subitem: true },
     { title: "Partner Projects", url: "" },
     { title: "Butterflies Rising", url: "https://butterflies-rising.sdohplace.org/", subitem: true, target: "_blank" },
