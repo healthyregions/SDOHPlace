@@ -21,7 +21,7 @@ const menu: SideMenuItem[] = [
 
 export default function AboutProgram() {
   return (
-    <CallPage title="About Program" menu={menu}>
+    <CallPage title="About Program" image="/images/about-fellowship.png" menu={menu}>
       <Paragraph>
         The <strong>SDOH & PLACE Fellowship Program</strong> is a part-time virtual program where Ambassadors
         will learn how to develop a social determinants of health (SDOH) place-based visualization
