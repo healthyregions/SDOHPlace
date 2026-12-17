@@ -7,12 +7,12 @@ import React from "react";
 const theProgram = { id: "the-program", title: "The Program" };
 const timeCommitment = { id: "time-commitment", title: "Time Commitment" };
 const stipend = { id: "stipend", title: "Stipend" };
-const lookingFor = { id: "who-were-looking-for", title: "Who We’re Looking For" };
+const lookingFor = { id: "who-we-look-for", title: "Who We Look For" };
 const eligibility = { id: "eligibility", title: "Eligibility" };
-const howToApply = { id: "how-to-apply", title: "How to Apply to the 2027 Fellowship Program", label: "How to Apply" };
-const dates = { id: "workshop-symposium-dates", title: "2027 Workshop & Symposium Dates", label: "Workshop & Symposium Dates" };
-const requirements = { id: "application-requirements", title: "2027 Application Requirements", label: "Application Requirements" };
-const infoSession = { id: "information-session", title: "2027 Fellowship Program Information Session", label: "Information Session" };
+const howToApply = { id: "how-to-apply", title: "How to Apply" };
+const dates = { id: "workshop-symposium-dates", title: "Workshop & Symposium Dates" };
+const requirements = { id: "application-requirements", title: "Application Requirements" };
+const infoSession = { id: "information-session", title: "Fellowship Program Information Session" };
 
 const menu: SideMenuItem[] = [
   { ...theProgram, children: [timeCommitment, stipend] },
@@ -25,15 +25,22 @@ export default function AboutProgram() {
     <CallPage title="About Program" image={{ src: "/images/about-fellowship.png", alt: "", width: 2600, height: 1200 }} menu={menu}>
       <Paragraph>
         The <strong>SDOH & PLACE Fellowship Program</strong> is a part-time virtual program where Ambassadors
-        will learn how to develop a social determinants of health (SDOH) place-based visualization
-        (e.g., asset map, story map, thematic map, or dashboard) based on a human-centered design
-        (HCD) framework and participatory design principles. Ambassadors will additionally contribute to
-        the SDOH & Place community toolkit&apos;s design, a core component of the SDOH & Place Project.
+        learn how to develop a social determinants of health (SDOH) place-based visualization (e.g.,
+        asset map, story map, thematic map, or dashboard) based on a human-centered design (HCD)
+        framework and participatory design principles.
+      </Paragraph>
+      <br />
+      <Paragraph>
+        Ambassadors, as part of the program, are walked through{" "}
+        <Link href={'https://toolkit.sdohplace.org/'} target='_blank' rel='noopener noreferrer'>the Dashboard Toolkit</Link>, a free
+        resource developed by the SDOH & Place Project Team available on our website. Additionally,
+        Ambassadors help shape the design of the Dashboard Toolkit, improving a core part of the
+        SDOH & Place project each year.
       </Paragraph>
 
       <PageSection item={theProgram}>
         <Paragraph>
-          This program has six virtual modules that will enhance Ambassadors’ design and technological
+          This program includes six virtual modules that strengthen Ambassadors’ design and technical
           skills, enabling them to create compelling place-based visualizations using SDOH data. The
           program features an introduction to human-centered design (HCD) and participatory design
           principles. HCD and participatory design principles emphasize social and spatial equity by
@@ -41,21 +48,21 @@ export default function AboutProgram() {
           communities that will use them, rather than simply for them. Furthermore, given that a
           substantial portion of SDOH and place-related data is geospatial in nature, our program
           highlights essential skills in spatial data wrangling, place-based visualizations, and spatial
-          analysis. Upon completing the program, Ambassadors will be capable of developing their own
+          analysis. Upon completing the program, Ambassadors are capable of developing their own
           application or prototype, which they may potentially refine within the context of their SDOH
           projects.
         </Paragraph>
         <br />
         <Paragraph>
-          Ambassadors will be introduced to a range of free and/or open-source GIS technologies to
-          enhance their design, analysis, and data communication skills. Ambassadors can choose from
+          Ambassadors are introduced to a range of free and/or open-source GIS technologies to
+          enhance their design, analysis, and data communication skills. Ambassadors choose from
           technologies that range from no-code options like StoryMapJS and uMap, to those that require
-          coding, such as R and MapBox GL, in order to create compelling place-based visualizations to
-          communicate their SDOH findings and health initiatives.
+          coding, such as R and MapBox GL, to create compelling place-based visualizations
+          communicating their SDOH findings and health initiatives.
         </Paragraph>
         <br />
         <Paragraph>
-          In previous cohorts, Ambassadors have created impactful projects for the advancement of
+          Across multiple cohorts, Ambassadors have created impactful projects for the advancement of
           health equity within their communities. Notable examples include:{" "}
           <Link href={'/showcase/hope-education-art-heat-chicago'} target='_blank' rel='noopener noreferrer'>Beth Beyer</Link>, who created the
           Hope, Education, & Art (HEAT) Chicago Map, an environmental-justice asset map, and{" "}
@@ -66,8 +73,9 @@ export default function AboutProgram() {
 
         <PageSection item={timeCommitment} sub>
           <Paragraph>
-            The SDOH & Place fellowship program will span from late April to late July. The total time
-            commitment required from Fellows is about 40 hours split into the following:
+            The SDOH & Place fellowship program roughly spans from late April to late July. The total time
+            commitment required from Ambassadors during the program is about 40 hours split into the
+            following:
 
             <NumberedList>
               <ListItem>Six 2-hour virtual workshops covering each module of{" "}
@@ -79,14 +87,14 @@ export default function AboutProgram() {
           </Paragraph>
           <br />
           <Paragraph>
-            In addition, all fellows will be <u>required</u> to attend a{" "}
-            <strong>2-day conference in Chicago, IL, in early Fall 2027</strong> to share and review their final prototypes.
+            In addition, all Ambassadors present their final prototypes at a{" "}
+            <strong>2-day conference in Chicago, IL, in early Fall 2027</strong>.
           </Paragraph>
         </PageSection>
 
         <PageSection item={stipend} sub>
           <Paragraph>
-            All Ambassadors* will receive the following:
+            All Ambassadors* receive the following:
 
             <List>
               <ListItem>$5,000 for the development of the proposed project
@@ -100,31 +108,30 @@ export default function AboutProgram() {
           </Paragraph>
           <br />
           <Paragraph>
-            The $5,000 stipend is for the ambassador’s time in working through the program, and it is up to
-            the individual how they would like to use the stipend. In the past, ambassadors have used this
-            stipend to fund participant costs (such as interviews and focus group meetings), project-related
-            travel, and software purchases. Travel funding will help cover the cost of lodging and travel to
-            the conference in Chicago.
+            The $5,000 stipend is for the Ambassador’s time in working through the program, and it is up to
+            the individual how they would like to use the stipend. Ambassadors have used this stipend to
+            fund participant costs (such as interviews and focus group meetings), project-related travel, and
+            software purchases. Travel funding helps cover the cost of lodging and travel to the conference
+            in Chicago.
           </Paragraph>
           <br />
           <Paragraph>
-            *We also have a few spots available each year for ambassadors that would like to attend the
-            program, but are unable to accept stipends (i.e., government employees, etc.). However, the
-            application will still remain competitive as we can only accept a limited number of these
-            applicants.
+            *Each year we also have a few spots available for ambassadors who would like to
+            attend the program but are unable to accept stipends (i.e., government employees, etc.).
+            Applications for these seats remain competitive as we can only accept a limited number.
           </Paragraph>
         </PageSection>
       </PageSection>
 
       <PageSection item={lookingFor}>
         <Paragraph>
-          We are seeking individuals in the field of health equity, regardless of their experience level. We
-          recognize health equity as an interdisciplinary field, and welcome applicants from fields such as
-          urban planning, sociology, geography, public health, and community organizing, etc. We
+          Each year, we seek individuals in the field of health equity, regardless of their experience level.
+          We recognize health equity as an interdisciplinary field, and welcome applicants from fields such
+          as urban planning, sociology, geography, public health, and community organizing, etc. We
           welcome individuals who are part of larger organizations and have the time and enthusiasm to
           bring their data visualization projects to fruition. Given that this program is a collaborative
           initiative, we are particularly interested in individuals who can provide their current expertise
-          within the field of health equity. Ideal candidates will have some experience with basic statistical
+          within the field of health equity. Ideal candidates have some experience with basic statistical
           software and database filters (e.g., Excel and Google spreadsheets) and simple web-mapping
           applications (e.g., Google Maps and Tripline). Above all, we highly value individuals who are
           determined to advance their skills in these areas—and bring their work in health equity—to a
@@ -161,7 +168,7 @@ export default function AboutProgram() {
             . If your immigration status is not
             on the list, we will unfortunately be unable to admit you to the SDOH & Place Fellowship
             program. Additionally, if your immigration status is eligible, please note that it may take on
-            average longer to receive your stipend than U.S Citizens. See the FAQ for more information.
+            average longer to receive your stipend than for U.S. Citizens. See the FAQ for more information.
           </Paragraph>
           <br />
           <Paragraph>
@@ -177,7 +184,10 @@ export default function AboutProgram() {
 
       <PageSection item={howToApply}>
         <Paragraph>
-          <strong>[Application Form will open Jan. 8th, 2027]</strong>
+          <strong>
+            Applications for the 2027 SDOH & Place Fellowship Program will open on Friday, Jan.
+            8th, 2027, and are due by Monday, March 1st, 2027.
+          </strong>
         </Paragraph>
         <br />
         <Paragraph>
@@ -190,12 +200,12 @@ export default function AboutProgram() {
             <strong>Module Workshops</strong> are planned for the following dates and times:
 
             <NumberedList>
-              <ListItem>Friday, April 30th from 10 AM- 12 PM CDT</ListItem>
-              <ListItem>Friday, May 14th from 10 AM- 12 PM CDT</ListItem>
-              <ListItem>Friday, May 28th from 10 AM- 12 PM CDT</ListItem>
-              <ListItem>Friday, June 25th from 10 AM- 12 PM CDT</ListItem>
-              <ListItem>Friday, July 23rd from 10 AM- 12 PM CDT</ListItem>
-              <ListItem>Friday, Aug. 6th from 10 AM- 12 PM CDT</ListItem>
+              <ListItem>Friday, April 30th, 2027, from 10 AM- 12 PM CDT</ListItem>
+              <ListItem>Friday, May 14th, 2027, from 10 AM- 12 PM CDT</ListItem>
+              <ListItem>Friday, May 28th, 2027, from 10 AM- 12 PM CDT</ListItem>
+              <ListItem>Friday, June 25th, 2027, from 10 AM- 12 PM CDT</ListItem>
+              <ListItem>Friday, July 23rd, 2027, from 10 AM- 12 PM CDT</ListItem>
+              <ListItem>Friday, Aug. 6th, 2027, from 10 AM- 12 PM CDT</ListItem>
             </NumberedList>
           </Paragraph>
           <br />
