@@ -1,6 +1,7 @@
 import CallPage, { List, ListItem, NumberedList, PageSection, Paragraph, SubList } from "@/components/CallPage";
 import { SideMenuItem } from "@/components/SideMenu";
 import FullWidthImage from "@/components/FullWidthImage";
+import ButtonWithIcon from "@/components/homepage/buttonwithicon";
 import Link from "next/link";
 import React from "react";
 
@@ -22,7 +23,7 @@ const menu: SideMenuItem[] = [
 
 export default function AboutProgram() {
   return (
-    <CallPage title="About Program" image={{ src: "/images/about-fellowship.png", alt: "", width: 2600, height: 1200 }} menu={menu}>
+    <CallPage title="About the Fellows Program" image={{ src: "/images/about-fellowship.png", alt: "", width: 2600, height: 1200 }} menu={menu}>
       <Paragraph>
         The <strong>SDOH & PLACE Fellowship Program</strong> is a part-time virtual program where Ambassadors
         learn how to develop a social determinants of health (SDOH) place-based visualization (e.g.,
@@ -88,7 +89,7 @@ export default function AboutProgram() {
           <br />
           <Paragraph>
             In addition, all Ambassadors present their final prototypes at a{" "}
-            <strong>2-day conference in Chicago, IL, in early Fall 2027</strong>.
+            <strong>2-day conference in Chicago, IL, in early Fall</strong>.
           </Paragraph>
         </PageSection>
 
@@ -190,8 +191,15 @@ export default function AboutProgram() {
           </strong>
         </Paragraph>
         <br />
-        <Paragraph>
-          The SDOH & Place Fellowship Program application can be accessed at:{" "}
+        <ButtonWithIcon
+          noBox={true}
+          label={"Access the SDOH & Place Fellowship Application"}
+          fillColor={"frenchviolet"}
+          labelColor={"white"}
+          onClick={() => window.open('https://go.illinois.edu/SDOH-27-APPLY', '_blank')}
+        ></ButtonWithIcon>
+        <Paragraph className="mt-3 text-base">
+          You may also access the application through the following url:{" "}
           <Link href={'https://go.illinois.edu/SDOH-27-APPLY'} target='_blank' rel='noopener noreferrer'>go.illinois.edu/SDOH-27-APPLY</Link>.
         </Paragraph>
 
