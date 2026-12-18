@@ -38,12 +38,12 @@ const ButtonWithIcon = (props: Props): JSX.Element => {
         disabled={props.disabled}
         sx={{
           width: props.width ? props.width : "auto ",
-          height: "3rem",
+          minHeight: "3rem",
           "@media (min-width: 768px)": {
-            height: "3.75rem",
+            minHeight: "3.75rem",
           },
           "@media only screen and (max-width: 921px) and (min-width: 768px)": {
-            height: "3.25rem",
+            minHeight: "3.25rem",
           },
           borderRadius: props.borderRadius ? props.borderRadius : "6.25rem",
           backgroundColor: `${fullConfig.theme.colors[props.fillColor]} !important`,
